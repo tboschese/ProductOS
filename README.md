@@ -35,3 +35,7 @@ The earlier terminal app, evaluation harness, and knowledge base are archived at
 `archive/full-infrastructure-2026-10-06`.
 
 No open-source license has been selected; normal copyright restrictions apply.
+
+## Contribuir
+
+Mudanças pequenas podem entrar por pull request.
